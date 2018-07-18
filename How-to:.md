@@ -1,0 +1,1 @@
+Currently, all you have to do is run the code in a Python3 console and use the function bookman() or bookwoman(). Custom seeds are optional, in int format.
